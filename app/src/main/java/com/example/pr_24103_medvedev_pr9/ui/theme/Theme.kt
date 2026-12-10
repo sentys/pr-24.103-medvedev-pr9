@@ -42,7 +42,7 @@ val AppTypography = Typography(
 @Composable
 fun Pz9Theme(
     darkTheme: Boolean = isSystemInDarkTheme(),
-    dynamicColor: Boolean = false,  // отключаем динамические цвета Android 12+
+    dynamicColor: Boolean = false,
     content: @Composable () -> Unit
 ) {
     val colorScheme = when {
